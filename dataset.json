@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Strength and power development with high protein intake for muscle recovery",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan totals 3,000-3,500 calories appropriate for strength athlete",
+      "Protein intake meets or exceeds 2.0g per kg bodyweight (170g+)",
+      "Includes 4-5 distinct meals distributed throughout the day",
+      "Meal plan is presented in compact, easy-to-read format"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (e.g., weightlifter or sprinter) requiring high caloric intake and protein emphasis, with specific macronutrient ratios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "High-intensity training performance with muscle recovery",
+      "restrictions": "Vegan, nut allergy, gluten-free"
+    },
+    "solution_criteria": [
+      "Meal plan is exactly 1 day (breakfast, lunch, dinner, and snacks) with all meals being vegan, nut-free, and gluten-free",
+      "Includes adequate protein sources (legumes, tofu, seeds, plant-based alternatives) to support muscle recovery for a 72kg athlete",
+      "All meals and snacks are practical, compact, and realistic to prepare/consume in a single day",
+      "Provides creative alternatives that maintain athletic performance nutrition despite multiple restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific dietary restriction (e.g., vegan athlete, lactose-intolerant competitor, or athlete with food allergies) requiring creative alternative options while maintaining performance nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Marathon training with carbohydrate loading and sustained energy for a 20km long run scheduled for 10am",
+      "restrictions": "Vegetarian, no dairy"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4-5 meals/snacks with appropriate timing around the 10am training session",
+      "Emphasizes carbohydrate-rich foods suitable for endurance performance and recovery",
+      "All meals respect vegetarian and dairy-free restrictions",
+      "Plan is concise and fits on a single page"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (e.g., marathon runner or cyclist) needing carbohydrate loading and sustained energy management with meal timing around training"
+  }
+]

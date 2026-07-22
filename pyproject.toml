@@ -1,0 +1,30 @@
+[project]
+name = "claude-course"
+version = "0.1.0"
+description = "Coursework and reference implementations from Anthropic's Claude API and Agents courses"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.51.0",
+    "mcp[cli]>=1.8.0",
+    "prompt-toolkit>=3.0.51",
+    "python-dotenv>=1.1.0",
+]
+
+# Extra dependencies used only by the lesson notebooks, not by the MCP chat CLI.
+[project.optional-dependencies]
+notebooks = [
+    "jupyter>=1.1.0",
+    "voyageai>=0.3.0",
+    "scikit-learn>=1.5.0",
+    "pandas>=2.2.0",
+    "numpy>=2.0.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "mcp_client", "mcp_server"]
+
+[tool.setuptools.packages.find]
+include = ["core*"]
